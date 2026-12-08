@@ -1,0 +1,166 @@
+{
+  "app": "TP",
+  "type": "roadtrip",
+  "version": 1,
+  "nom": "Saint-Paul-de-Vence",
+  "savedSpotIds": [
+    "stpaul-1",
+    "stpaul-2",
+    "stpaul-3",
+    "stpaul-4",
+    "stpaul-5",
+    "stpaul-6",
+    "stpaul-7",
+    "stpaul-8",
+    "stpaul-9",
+    "stpaul-10",
+    "barycentre-roadtrip"
+  ],
+  "customSpots": [
+    {
+      "id": "stpaul-1",
+      "title": "1 - Saint-Paul-de-Vence",
+      "lat": 43.696973,
+      "lng": 7.122138,
+      "desc": [
+        "Dim. 27/12, 17h : installation, apéritif à 8, remparts illuminés et dîner",
+        "Vin chaud, illuminations jusqu'au 3 janvier"
+      ],
+      "img": "https://raw.githubusercontent.com/parisistiti-cell/Donn-es-partag-es/main/stpaul-01.jpg",
+      "isCustom": true,
+      "numero": "1S"
+    },
+    {
+      "id": "stpaul-2",
+      "title": "2 - Fondation Maeght",
+      "lat": 43.700717,
+      "lng": 7.114874,
+      "desc": [
+        "Lun. 28/12 matin : collections, sculptures de Miró et Giacometti",
+        "1,5 km, 6 min en voiture ou 20 min à pied"
+      ],
+      "img": "https://raw.githubusercontent.com/parisistiti-cell/Donn-es-partag-es/main/stpaul-02.jpg",
+      "isCustom": true,
+      "numero": "2S"
+    },
+    {
+      "id": "stpaul-3",
+      "title": "3 - Vence",
+      "lat": 43.722322,
+      "lng": 7.111703,
+      "desc": [
+        "Lun. 28/12 après-midi : cité historique, cathédrale, remparts (5,5 km, 14 min)",
+        "Pissaladière, daube, chèvre, vins de Bellet ou Côtes de Provence",
+        "Chapelle Matisse généralement fermée le lundi"
+      ],
+      "img": "https://raw.githubusercontent.com/parisistiti-cell/Donn-es-partag-es/main/stpaul-03.jpg",
+      "isCustom": true,
+      "numero": "3S"
+    },
+    {
+      "id": "stpaul-4",
+      "title": "4 - Nice - Cours Saleya",
+      "lat": 43.6954,
+      "lng": 7.2755,
+      "desc": [
+        "Mar. 29/12 matin : marché et Vieux-Nice (25,7 km, 46 min)",
+        "Socca, petits farcis, pan bagnat, tourte de blettes"
+      ],
+      "img": "https://raw.githubusercontent.com/parisistiti-cell/Donn-es-partag-es/main/stpaul-04.jpg",
+      "isCustom": true,
+      "numero": "4S"
+    },
+    {
+      "id": "stpaul-5",
+      "title": "5 - Nice - Colline du Château",
+      "lat": 43.6956,
+      "lng": 7.2808,
+      "desc": [
+        "Mar. 29/12 après-midi : panorama sur la Baie des Anges"
+      ],
+      "img": "https://raw.githubusercontent.com/parisistiti-cell/Donn-es-partag-es/main/stpaul-05.jpg",
+      "isCustom": true,
+      "numero": "5S"
+    },
+    {
+      "id": "stpaul-6",
+      "title": "6 - Nice - Village de Noël",
+      "lat": 43.696,
+      "lng": 7.268,
+      "desc": [
+        "Mar. 29/12 soir : jardin Albert 1er et illuminations place Masséna"
+      ],
+      "img": "https://raw.githubusercontent.com/parisistiti-cell/Donn-es-partag-es/main/stpaul-06.jpg",
+      "isCustom": true,
+      "numero": "6S"
+    },
+    {
+      "id": "stpaul-7",
+      "title": "7 - Antibes - Musée Picasso",
+      "lat": 43.5807,
+      "lng": 7.1281,
+      "desc": [
+        "Mer. 30/12 : remparts Vauban, musée Picasso, marché, port (17,2 km, 44 min)",
+        "Poissons grillés, bouillabaisse, fruits de mer"
+      ],
+      "img": "https://raw.githubusercontent.com/parisistiti-cell/Donn-es-partag-es/main/stpaul-07.jpg",
+      "isCustom": true,
+      "numero": "7S"
+    },
+    {
+      "id": "stpaul-8",
+      "title": "8 - Réveillon à Saint-Paul",
+      "lat": 43.6962,
+      "lng": 7.1218,
+      "desc": [
+        "Jeu. 31/12 : galeries, ateliers, café, pétanque",
+        "Dîner de la Saint-Sylvestre à 8, à réserver très en amont",
+        "Truffe noire, Saint-Jacques, treize desserts"
+      ],
+      "img": "https://raw.githubusercontent.com/parisistiti-cell/Donn-es-partag-es/main/stpaul-08.jpg",
+      "isCustom": true,
+      "numero": "8S"
+    },
+    {
+      "id": "stpaul-9",
+      "title": "9 - Cannes - Croisette et Suquet",
+      "lat": 43.551,
+      "lng": 7.0123,
+      "desc": [
+        "Ven. 1/01 après-midi : Croisette, Suquet (27,1 km, 58 min)",
+        "Village de Noël, allées de la Liberté"
+      ],
+      "img": "https://raw.githubusercontent.com/parisistiti-cell/Donn-es-partag-es/main/stpaul-09.jpg",
+      "isCustom": true,
+      "numero": "9S"
+    },
+    {
+      "id": "stpaul-10",
+      "title": "10 - Grasse - Parfums",
+      "lat": 43.657349,
+      "lng": 6.921142,
+      "desc": [
+        "Sam. 2/01 : parfumerie (Fragonard, Molinard ou Galimard), atelier, vieille ville (22,3 km, 41 min)",
+        "Fougassette, dîner d'au revoir"
+      ],
+      "img": "https://raw.githubusercontent.com/parisistiti-cell/Donn-es-partag-es/main/stpaul-10.jpg",
+      "isCustom": true,
+      "numero": "10S"
+    },
+    {
+      "id": "barycentre-roadtrip",
+      "title": "🏠 Camp de base : Saint-Paul-de-Vence",
+      "lat": 43.700611,
+      "lng": 7.125306,
+      "desc": [
+        "Hébergement : chemin du Malvan, 06570 Saint-Paul-de-Vence",
+        "Séjour du 27/12/2026 au 3/01/2027, 4 couples",
+        "Dim. 3/01 : petit-déjeuner et départ à 10h"
+      ],
+      "img": "https://raw.githubusercontent.com/parisistiti-cell/Donn-es-partag-es/main/stpaul-00.jpg",
+      "isCustom": true,
+      "isBarycentre": true
+    }
+  ],
+  "savedAt": "2026-12-08T12:00:00.000Z"
+}
