@@ -11,6 +11,7 @@
     "stpaul-5",
     "stpaul-6",
     "stpaul-7",
+    "stpaul-11",
     "stpaul-8",
     "stpaul-9",
     "stpaul-10",
@@ -100,7 +101,7 @@
       "lat": 43.5807,
       "lng": 7.1281,
       "desc": [
-        "Mer. 30/12 : remparts Vauban, musée Picasso, marché, port (17,2 km, 44 min)",
+        "Mer. 30/12 matin : remparts Vauban, musée Picasso, marché, port (17,2 km, 44 min)",
         "Poissons grillés, bouillabaisse, fruits de mer"
       ],
       "img": "https://raw.githubusercontent.com/parisistiti-cell/Donn-es-partag-es/main/stpaul-07.jpg",
@@ -108,8 +109,23 @@
       "numero": "7S"
     },
     {
+      "id": "stpaul-11",
+      "title": "8 - Île Sainte-Marguerite - Masque de fer",
+      "lat": 43.5237,
+      "lng": 7.0446,
+      "desc": [
+        "Mer. 30/12 après-midi : traversée d'environ 15 min depuis Cannes (quai Laubeuf)",
+        "Fort Royal : prisons d'État et cellule du Masque de fer",
+        "Musée en hiver : mardi à dimanche, 10h30-13h15 et 14h15-16h45 ; fermé le 1er janvier",
+        "Dernier retour vers 17h : vérifier les horaires du bateau"
+      ],
+      "img": "https://raw.githubusercontent.com/parisistiti-cell/Donn-es-partag-es/main/stpaul-11.jpg",
+      "isCustom": true,
+      "numero": "8S"
+    },
+    {
       "id": "stpaul-8",
-      "title": "8 - Réveillon à Saint-Paul",
+      "title": "9 - Réveillon à Saint-Paul",
       "lat": 43.6962,
       "lng": 7.1218,
       "desc": [
@@ -119,11 +135,11 @@
       ],
       "img": "https://raw.githubusercontent.com/parisistiti-cell/Donn-es-partag-es/main/stpaul-08.jpg",
       "isCustom": true,
-      "numero": "8S"
+      "numero": "9S"
     },
     {
       "id": "stpaul-9",
-      "title": "9 - Cannes - Croisette et Suquet",
+      "title": "10 - Cannes - Croisette et Suquet",
       "lat": 43.551,
       "lng": 7.0123,
       "desc": [
@@ -132,11 +148,11 @@
       ],
       "img": "https://raw.githubusercontent.com/parisistiti-cell/Donn-es-partag-es/main/stpaul-09.jpg",
       "isCustom": true,
-      "numero": "9S"
+      "numero": "10S"
     },
     {
       "id": "stpaul-10",
-      "title": "10 - Grasse - Parfums",
+      "title": "11 - Grasse - Parfums",
       "lat": 43.657349,
       "lng": 6.921142,
       "desc": [
@@ -145,7 +161,7 @@
       ],
       "img": "https://raw.githubusercontent.com/parisistiti-cell/Donn-es-partag-es/main/stpaul-10.jpg",
       "isCustom": true,
-      "numero": "10S"
+      "numero": "11S"
     },
     {
       "id": "barycentre-roadtrip",
